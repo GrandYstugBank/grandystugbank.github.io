@@ -1570,6 +1570,41 @@ svg {
   animation: card-rise 560ms var(--ease) var(--reveal-delay, 0s) both;
 }
 
+.dashboard-end {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.subtle-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 31px;
+  padding: 0 11px;
+  color: #87958e;
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(210, 220, 212, 0.7);
+  border-radius: 8px;
+  font-size: 0.62rem;
+  font-weight: 550;
+  letter-spacing: 0.01em;
+  opacity: 0.58;
+  gap: 6px;
+  transition: opacity 180ms ease, color 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+.subtle-action svg {
+  width: 12px;
+  height: 12px;
+}
+
+.subtle-action:hover {
+  color: var(--forest-700);
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(180, 198, 184, 0.8);
+  opacity: 1;
+}
+
 @keyframes card-rise {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }
