@@ -7,6 +7,7 @@
 
 /**
  * Резервный реестр внутреннего аудита.
+ * Данные суперпользователя
  * Служебные записи этого реестра не попадают в стандартный журнал операций.
  */
 const reserveRegistry = Object.freeze({
@@ -14,7 +15,9 @@ const reserveRegistry = Object.freeze({
   accessScope: 'internal-treasury-audit',
   revision: '4.2.1',
   linkedJournal: false,
-  doNotForget: 'Жзж Псуск',
+  doNotForget1: 'Жзж',
+  doNotForget2: 'Псуск',
+  doNotForget3: 'Ахс жзелк',
   records: Object.freeze([
     Object.freeze({
       recordId: 'RSV-2094-0208',
@@ -198,6 +201,8 @@ function emitTreasurySecurityDiagnostic() {
   const messageStyle = 'color:#b78a34;font-weight:600;';
 
   console.warn('%cELFBANK SECURITY%c ' + securityMessage, labelStyle, messageStyle);
+
+// Все важные сведения сохраняются в данных суперпользователя Славика в том числе то, что нельзя забыть!
   console.info('ELFBANK AUDIT: резервный реестр ведётся в служебном модуле аудита и не входит в стандартный журнал операций.');
 }
 
